@@ -44,6 +44,9 @@ ARTICLES = [
   </tbody>
 </table>
 
+<h2>How long does it last? Per product</h2>
+<p>Use by products spoil fastest. These guides give the fridge, freezer and opened times per product: <a href="/guides/how-long-does-mince-last.html">mince</a>, <a href="/guides/how-long-does-chicken-last.html">chicken</a>, <a href="/guides/how-long-does-fish-last.html">fish</a>, <a href="/guides/how-long-does-milk-last.html">milk</a>, <a href="/guides/how-long-does-yoghurt-last.html">yoghurt</a>, <a href="/guides/how-long-does-cooked-rice-last.html">cooked rice</a> and <a href="/guides/how-long-do-leftovers-last.html">leftovers</a>. Or see <a href="/guides/">all storage guides</a>.</p>
+
 <h2>Opened is a different story</h2>
 <p>Both dates only apply to <strong>unopened</strong> packs stored as the label says. Once opened, the clock speeds up. The label often says "once opened, consume within 3 days" — that rule beats the printed date.</p>
 
@@ -85,6 +88,9 @@ ARTICLES = [
     <tr><td>Invriezen</td><td>Zelden nodig</td><td>Vóór de datum, om het langer te bewaren</td></tr>
   </tbody>
 </table>
+
+<h2>Hoe lang is het houdbaar? Per product</h2>
+<p>TGT-producten bederven het snelst. In deze gidsen staat per product hoe lang het in de koelkast, in de vriezer en na openen goed blijft: <a href="/nl/gidsen/hoe-lang-is-gehakt-houdbaar.html">gehakt</a>, <a href="/nl/gidsen/hoe-lang-is-kip-houdbaar.html">kip</a>, <a href="/nl/gidsen/hoe-lang-is-vis-houdbaar.html">vis</a>, <a href="/nl/gidsen/hoe-lang-is-melk-houdbaar.html">melk</a>, <a href="/nl/gidsen/hoe-lang-is-yoghurt-houdbaar.html">yoghurt</a>, <a href="/nl/gidsen/hoe-lang-is-gekookte-rijst-houdbaar.html">gekookte rijst</a> en <a href="/nl/gidsen/hoe-lang-zijn-restjes-houdbaar.html">restjes</a>. Of bekijk <a href="/nl/gidsen/">alle bewaargidsen</a>.</p>
 
 <h2>Geopend is een ander verhaal</h2>
 <p>Beide data gelden alleen voor een <strong>ongeopende</strong> verpakking die je bewaart zoals op het etiket staat. Na openen gaat de klok sneller. Staat er "na openen binnen 3 dagen gebruiken", dan gaat die regel vóór de gedrukte datum.</p>
