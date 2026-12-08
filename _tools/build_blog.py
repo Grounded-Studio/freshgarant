@@ -36,7 +36,7 @@ T = {
     "f_product": [("/features.html", "All features"), ("/savings.html", "Savings calculator"), ("/blog/", "Blog"), ("/guides/", "Storage guides"), ("/download.html", "Download the app")],
     "f_legal": [("/privacy.html", "Privacy"), ("/terms.html", "Terms"), ("/delete-data.html", "Delete your data"), ("/contact.html", "Contact")],
     "copy": "© 2026 Grounded Studio · Made with care in the Netherlands",
-    "also": 'Also by us: <a href="https://buildexact.app/">BuildExact</a> · <a href="https://circuittrace.app/">Circuit Trace</a>',
+    "also": 'Also by us: <a href="https://buildexact.app/">BuildExact</a> · <a href="https://circuittrace.app/">Circuit Trace</a> · <a href="https://linktr.ee/grounded_studio">All our links</a>',
     "date": "26 October 2026", "lang_name": "en",
   },
   "nl": {
@@ -56,7 +56,7 @@ T = {
     "f_product": [("/nl/features.html", "Alle functies"), ("/nl/savings.html", "Besparings-calculator"), ("/nl/blog/", "Blog"), ("/nl/gidsen/", "Bewaargidsen"), ("/nl/download.html", "App downloaden")],
     "f_legal": [("/nl/privacy.html", "Privacy"), ("/nl/terms.html", "Voorwaarden"), ("/nl/delete-data.html", "Gegevens verwijderen"), ("/nl/contact.html", "Contact")],
     "copy": "© 2026 Grounded Studio · Gemaakt met zorg in Nederland",
-    "also": 'Ook van ons: <a href="https://buildexact.app/nl/">BuildExact</a> · <a href="https://circuittrace.app/">Circuit Trace</a>',
+    "also": 'Ook van ons: <a href="https://buildexact.app/nl/">BuildExact</a> · <a href="https://circuittrace.app/">Circuit Trace</a> · <a href="https://linktr.ee/grounded_studio">Al onze links</a>',
     "date": "26 oktober 2026", "lang_name": "nl",
   },
 }
