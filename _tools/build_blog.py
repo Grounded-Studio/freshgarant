@@ -70,6 +70,9 @@ def url_of(lang, slug=None):
 
 
 def head(lang, title, desc, path_en, path_nl, og_type, ld):
+    # Drop " | brand" when the full title would get cut off in search results
+    if len(title) > 60 and " | " in title:
+        title = title.rsplit(" | ", 1)[0]
     path = path_en if lang == "en" else path_nl
     e = html.escape
     return f"""<!doctype html>

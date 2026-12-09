@@ -17,8 +17,7 @@ YT = "qDHaiyUZwjI"             # main video: 2.2.9, everything new (2026-11-23)
 PLAY = "https://play.google.com/store/apps/details?id=app.rork.versgarant"
 
 TITLE = "FreshGarant Video: How Long Does Food Keep? Everything New"
-DESC = ("Watch how FreshGarant fills in how long food keeps, moves the date when you open something and freezes "
-        "what expires today with one tap. Plus storage guides, leftovers, your week in one card and backups.")
+DESC = "Watch how FreshGarant fills in how long food keeps, moves the date when you open something and freezes what expires today with one tap."
 THUMB = "/assets/images/video-new-thumb-1280.webp?v=20261128"
 
 src = open(os.path.join(ROOT, "download.html"), encoding="utf-8").read()
