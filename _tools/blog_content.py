@@ -437,4 +437,5 @@ ARTICLES = [
 
 
 from blog_content_nov import ARTICLES_NOV  # noqa: E402
-ARTICLES = ARTICLES_NOV + ARTICLES
+from blog_content_dec import ARTICLES_DEC  # noqa: E402
+ARTICLES = ARTICLES_DEC + ARTICLES_NOV + ARTICLES

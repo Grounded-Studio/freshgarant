@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://freshgarant.app/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://freshgarant.app/" />
@@ -62,7 +62,7 @@
 
   <url>
     <loc>https://freshgarant.app/nl/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://freshgarant.app/" />
@@ -136,7 +136,7 @@
   </url>
   <url>
     <loc>https://freshgarant.app/blog/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://freshgarant.app/blog/" />
@@ -145,12 +145,30 @@
   </url>
   <url>
     <loc>https://freshgarant.app/nl/blog/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://freshgarant.app/blog/" />
     <xhtml:link rel="alternate" hreflang="nl" href="https://freshgarant.app/nl/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://freshgarant.app/blog/" />
+  </url>
+  <url>
+    <loc>https://freshgarant.app/blog/christmas-leftovers-how-long-do-they-keep.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://freshgarant.app/blog/christmas-leftovers-how-long-do-they-keep.html" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://freshgarant.app/nl/blog/kerstrestjes-hoe-lang-houdbaar.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://freshgarant.app/blog/christmas-leftovers-how-long-do-they-keep.html" />
+  </url>
+  <url>
+    <loc>https://freshgarant.app/nl/blog/kerstrestjes-hoe-lang-houdbaar.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://freshgarant.app/blog/christmas-leftovers-how-long-do-they-keep.html" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://freshgarant.app/nl/blog/kerstrestjes-hoe-lang-houdbaar.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://freshgarant.app/blog/christmas-leftovers-how-long-do-they-keep.html" />
   </url>
   <url>
     <loc>https://freshgarant.app/blog/what-to-cook-with-whats-in-your-fridge.html</loc>
